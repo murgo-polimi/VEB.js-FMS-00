@@ -1,0 +1,4550 @@
+{
+ "context": {
+  "UnitOfMeasureScale": 1,
+  "Zup": false,
+  "RepoPath": ""
+ },
+ "scene": [
+  "building",
+  "hall",
+  "hall.floor",
+  "hall.structure",
+  "hall.wallFront",
+  "hall.wallBack",
+  "hall.wallWest",
+  "hall.wallEast",
+  "hall.roof",
+  "hall.lighting",
+  "hall.doorFront",
+  "hall.doorEast",
+  "hall.crane",
+  "hall.crane.trolley",
+  "hall.crane.hook",
+  "track1",
+  "RGV",
+  "RGV.body",
+  "RGV.lift",
+  "RGV.fork",
+  "RGV.palletPos",
+  "LU1",
+  "LU1.turntable",
+  "LU1.palletPos",
+  "LU1.door",
+  "MT1",
+  "MT1.apcChanger",
+  "MT1.apcPos1",
+  "MT1.apcPos2",
+  "MT1.apcDoorLeft",
+  "MT1.apcDoorRight",
+  "MT1.table",
+  "MT1.rotaryTable",
+  "MT1.palletClamp",
+  "MT1.workPos",
+  "MT1.column",
+  "MT1.spindleHead",
+  "MT1.spindle",
+  "MT1.tcDoor",
+  "MT1.tcAxial",
+  "MT1.tcArm",
+  "MT1.operatorDoor",
+  "MT1.magLoader",
+  "MT1.magLoaderZ",
+  "MT1.magLoaderY",
+  "MT1.magDrawer",
+  "MT1.spindleTool",
+  "MT1.tcToolNew",
+  "MT2",
+  "MT2.apcChanger",
+  "MT2.apcPos1",
+  "MT2.apcPos2",
+  "MT2.apcDoorLeft",
+  "MT2.apcDoorRight",
+  "MT2.table",
+  "MT2.rotaryTable",
+  "MT2.palletClamp",
+  "MT2.workPos",
+  "MT2.column",
+  "MT2.spindleHead",
+  "MT2.spindle",
+  "MT2.tcDoor",
+  "MT2.tcAxial",
+  "MT2.tcArm",
+  "MT2.operatorDoor",
+  "MT2.magLoader",
+  "MT2.magLoaderZ",
+  "MT2.magLoaderY",
+  "MT2.magDrawer",
+  "MT2.spindleTool",
+  "MT2.tcToolNew",
+  "RACK",
+  "RACK.L1_S1",
+  "RACK.L1_S2",
+  "RACK.L1_S3",
+  "RACK.L1_S4",
+  "RACK.L1_S5",
+  "RACK.L1_S6",
+  "RACK.L1_S7",
+  "RACK.L1_S8",
+  "RACK.L1_S9",
+  "RACK.L1_S10",
+  "RACK.L1_S11",
+  "RACK.L1_S12",
+  "RACK.L1_S13",
+  "RACK.L1_S14",
+  "RACK.L1_S15",
+  "RACK.L1_S16",
+  "RACK.L1_S17",
+  "RACK.L2_S1",
+  "RACK.L2_S2",
+  "RACK.L2_S3",
+  "RACK.L2_S4",
+  "RACK.L2_S5",
+  "RACK.L2_S6",
+  "RACK.L2_S7",
+  "RACK.L2_S8",
+  "RACK.L2_S9",
+  "RACK.L2_S10",
+  "RACK.L2_S11",
+  "RACK.L2_S12",
+  "RACK.L2_S13",
+  "RACK.L2_S14",
+  "RACK.L2_S15",
+  "RACK.L2_S16",
+  "RACK.L2_S17",
+  "P01",
+  "P01.partsIn",
+  "P01.partsOut",
+  "P02",
+  "P02.partsIn",
+  "P02.partsOut",
+  "P03",
+  "P03.partsIn",
+  "P03.partsOut",
+  "P04",
+  "P04.partsIn",
+  "P04.partsOut",
+  "P05",
+  "P05.partsIn",
+  "P05.partsOut",
+  "P06",
+  "P06.partsIn",
+  "P06.partsOut",
+  "P07",
+  "P07.partsIn",
+  "P07.partsOut",
+  "P08",
+  "P08.partsIn",
+  "P08.partsOut",
+  "P09",
+  "P09.partsIn",
+  "P09.partsOut",
+  "P10",
+  "P10.partsIn",
+  "P10.partsOut",
+  "P11",
+  "P11.partsIn",
+  "P11.partsOut",
+  "P12",
+  "P12.partsIn",
+  "P12.partsOut",
+  "P13",
+  "P13.partsIn",
+  "P13.partsOut",
+  "P14",
+  "P14.partsIn",
+  "P14.partsOut",
+  "P15",
+  "P15.partsIn",
+  "P15.partsOut",
+  "P16",
+  "P16.partsIn",
+  "P16.partsOut",
+  "P17",
+  "P17.partsIn",
+  "P17.partsOut",
+  "K01",
+  "K02",
+  "K03",
+  "K03.partsOut",
+  "K04",
+  "K04.partsOut",
+  "K05",
+  "K06",
+  "K07",
+  "K07.partsOut",
+  "K08",
+  "K08.partsOut",
+  "K09",
+  "K10",
+  "K11",
+  "K11.partsOut",
+  "K12",
+  "K13",
+  "K14",
+  "fence.station1",
+  "fence.station2",
+  "fence.station3",
+  "fence.station4",
+  "fence.back",
+  "fence.start",
+  "fence.end",
+  "fence.MT1.mag1",
+  "fence.MT1.mag2",
+  "fence.MT1.mag3",
+  "fence.MT1.mag4",
+  "fence.MT2.mag1",
+  "fence.MT2.mag2",
+  "fence.MT2.mag3",
+  "fence.MT2.mag4",
+  "MT1.toolB",
+  "MT1.toolP",
+  "MT2.toolB",
+  "MT2.toolP"
+ ],
+ "assets": [
+  {
+   "id": "FMS",
+   "descr": "FMS-02: 2 HMC X1200 4-axis (white) with 2-module side tool magazines, 1 L/U station, 2-level pallet rack along the track, RGV stacker - textured (PBR) models",
+   "type": "https://w3id.org/ontoeng/factory#ManufacturingSystem",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "building",
+   "descr": "Shop floor",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcBuilding",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "hall",
+   "descr": "Machining hall 36 x 24 m, eaves 9 m, 10 t bridge crane",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcBuildingElementProxy",
+   "position": [
+    10.0,
+    0.0,
+    -1.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "parentObject": "building"
+  },
+  {
+   "id": "hall.floor",
+   "descr": "floor slab with walkway markings",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcSlab",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#floor",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.structure",
+   "descr": "steel portal frames, purlins, crane runway",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcBeam",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#structure",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.wallFront",
+   "descr": "front wall (+z), sectional door and personnel door",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcWall",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#wall_front",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.wallBack",
+   "descr": "back wall (-z), personnel door",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcWall",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#wall_back",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.wallWest",
+   "descr": "west gable (-x)",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcWall",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#wall_west",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.wallEast",
+   "descr": "east gable (+x), sectional door",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcWall",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#wall_east",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.roof",
+   "descr": "duo-pitch roof with ridge skylight",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcRoof",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#roof",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.lighting",
+   "descr": "high-bay lights",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcLightFixture",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#lighting",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.doorFront",
+   "descr": "sectional door 4.0 x 4.5 m (y +4.5 = open)",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcDoor",
+   "position": [
+    -8.5,
+    0.0,
+    11.82
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#door_front",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.doorEast",
+   "descr": "sectional door 4.0 x 4.5 m (y +4.5 = open)",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcDoor",
+   "position": [
+    17.82,
+    0.0,
+    7.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#door_east",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.crane",
+   "descr": "10 t bridge crane (x)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    12.0,
+    6.8,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#crane_bridge",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall",
+   "parentObject": "hall"
+  },
+  {
+   "id": "hall.crane.trolley",
+   "descr": "crane trolley (z)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    1.05,
+    -3.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#crane_trolley",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall.crane",
+   "parentObject": "hall.crane"
+  },
+  {
+   "id": "hall.crane.hook",
+   "descr": "crane hook (y)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    -1.85,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "industrial_building_36x24m.glb#crane_hook",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "hall.crane.trolley",
+   "parentObject": "hall.crane.trolley"
+  },
+  {
+   "id": "track1",
+   "descr": "RGV track, 25.2 m",
+   "type": "https://standards.buildingsmart.org/IFC/DEV/IFC4/ADD1/OWL#IfcElement",
+   "position": [
+    -2.2,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "rgv_track_25.2m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "RGV",
+   "descr": "RGV stacker (origin = rail start)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "rgv_stacker.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "RGV.body",
+   "descr": "RGV body (x)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "rgv_stacker.glb#rgv_body",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RGV",
+   "parentObject": "RGV"
+  },
+  {
+   "id": "RGV.lift",
+   "descr": "RGV lift (y)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.78,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "rgv_stacker.glb#rgv_lift",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RGV.body",
+   "parentObject": "RGV.body"
+  },
+  {
+   "id": "RGV.fork",
+   "descr": "RGV telescopic fork (z)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "rgv_stacker.glb#rgv_fork",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RGV.lift",
+   "parentObject": "RGV.lift"
+  },
+  {
+   "id": "RGV.palletPos",
+   "descr": "pallet on the fork",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RGV.fork",
+   "parentObject": "RGV.fork"
+  },
+  {
+   "id": "LU1",
+   "descr": "LU1 - L/U station with turntable and half-cylinder door",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.5,
+    0.0,
+    -1.4
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "lu_station_cyl.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "LU1.turntable",
+   "descr": "L/U turntable",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.78,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "lu_station_cyl.glb#lu_turntable",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "LU1",
+   "parentObject": "LU1"
+  },
+  {
+   "id": "LU1.palletPos",
+   "descr": "pallet position",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPosition",
+   "position": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "LU1.turntable",
+   "parentObject": "LU1.turntable"
+  },
+  {
+   "id": "LU1.door",
+   "descr": "half-cylinder door",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.35,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "lu_station_cyl.glb#lu_door",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "LU1",
+   "parentObject": "LU1"
+  },
+  {
+   "id": "MT1",
+   "descr": "MT1 - HMC X1200 4-axis with 2-module side tool magazine, right-hand (operator side toward +x)",
+   "type": "https://w3id.org/ontoeng/factory#MachineTool",
+   "position": [
+    8.7,
+    0.0,
+    -1.4
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "MT1.apcChanger",
+   "descr": "apcChanger",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.22,
+    -0.555
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#apc_turntable",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.apcPos1",
+   "descr": "apcPos1",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    0.0,
+    0.68,
+    0.555
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.apcChanger",
+   "parentObject": "MT1.apcChanger"
+  },
+  {
+   "id": "MT1.apcPos2",
+   "descr": "apcPos2",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    0.0,
+    0.68,
+    -0.555
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.apcChanger",
+   "parentObject": "MT1.apcChanger"
+  },
+  {
+   "id": "MT1.apcDoorLeft",
+   "descr": "apcDoorLeft",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.25,
+    -0.555
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#apc_door_left",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.apcDoorRight",
+   "descr": "apcDoorRight",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.25,
+    -0.555
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#apc_door_right",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.table",
+   "descr": "table",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.72,
+    -2.305
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#table",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.rotaryTable",
+   "descr": "rotaryTable",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#rotary_table",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.table",
+   "parentObject": "MT1.table"
+  },
+  {
+   "id": "MT1.palletClamp",
+   "descr": "palletClamp",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.06,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#pallet_clamp",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.rotaryTable",
+   "parentObject": "MT1.rotaryTable"
+  },
+  {
+   "id": "MT1.workPos",
+   "descr": "workPos",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    0.0,
+    0.11,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.palletClamp",
+   "parentObject": "MT1.palletClamp"
+  },
+  {
+   "id": "MT1.column",
+   "descr": "column",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    1.0,
+    -4.205
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#column",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.spindleHead",
+   "descr": "spindleHead",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.18,
+    0.65
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#spindle_head",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.column",
+   "parentObject": "MT1.column"
+  },
+  {
+   "id": "MT1.spindle",
+   "descr": "spindle",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.54
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#spindle",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.spindleHead",
+   "parentObject": "MT1.spindleHead"
+  },
+  {
+   "id": "MT1.tcDoor",
+   "descr": "tcDoor",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -1.56,
+    3.0,
+    -2.85
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#tc_door",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.tcAxial",
+   "descr": "tcAxial",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -1.69,
+    2.18,
+    -2.975
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#tc_axial",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.tcArm",
+   "descr": "tcArm",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#tc_arm",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.tcAxial",
+   "parentObject": "MT1.tcAxial"
+  },
+  {
+   "id": "MT1.operatorDoor",
+   "descr": "operatorDoor",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    1.6,
+    1.6,
+    -2.44
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#operator_door",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.magLoader",
+   "descr": "magLoader",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -3.82,
+    3.38,
+    -2.225
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#mag_loader",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.magLoaderZ",
+   "descr": "magLoaderZ",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    -1.2,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#mag_loader_z",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.magLoader",
+   "parentObject": "MT1.magLoader"
+  },
+  {
+   "id": "MT1.magLoaderY",
+   "descr": "magLoaderY",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.44,
+    0.0,
+    -0.3
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#mag_loader_y",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.magLoaderZ",
+   "parentObject": "MT1.magLoaderZ"
+  },
+  {
+   "id": "MT1.magDrawer",
+   "descr": "magDrawer",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -4.02,
+    0.46,
+    -1.525
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#mag_load_drawer",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.spindleTool",
+   "descr": "spindleTool",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.04
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#spindle_tool",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.spindle",
+   "parentObject": "MT1.spindle"
+  },
+  {
+   "id": "MT1.tcToolNew",
+   "descr": "tcToolNew",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -1.09,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#tc_tool_new",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.tcArm",
+   "parentObject": "MT1.tcArm"
+  },
+  {
+   "id": "MT2",
+   "descr": "MT2 - HMC X1200 4-axis with 2-module side tool magazine, left-hand (operator side toward -x)",
+   "type": "https://w3id.org/ontoeng/factory#MachineTool",
+   "position": [
+    14.9,
+    0.0,
+    -1.4
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "MT2.apcChanger",
+   "descr": "apcChanger",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.22,
+    -0.555
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#apc_turntable",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.apcPos1",
+   "descr": "apcPos1",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    0.0,
+    0.68,
+    0.555
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.apcChanger",
+   "parentObject": "MT2.apcChanger"
+  },
+  {
+   "id": "MT2.apcPos2",
+   "descr": "apcPos2",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    0.0,
+    0.68,
+    -0.555
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.apcChanger",
+   "parentObject": "MT2.apcChanger"
+  },
+  {
+   "id": "MT2.apcDoorLeft",
+   "descr": "apcDoorLeft",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.25,
+    -0.555
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#apc_door_left",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.apcDoorRight",
+   "descr": "apcDoorRight",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.25,
+    -0.555
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#apc_door_right",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.table",
+   "descr": "table",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.72,
+    -2.305
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#table",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.rotaryTable",
+   "descr": "rotaryTable",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#rotary_table",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.table",
+   "parentObject": "MT2.table"
+  },
+  {
+   "id": "MT2.palletClamp",
+   "descr": "palletClamp",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.06,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#pallet_clamp",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.rotaryTable",
+   "parentObject": "MT2.rotaryTable"
+  },
+  {
+   "id": "MT2.workPos",
+   "descr": "workPos",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    0.0,
+    0.11,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.palletClamp",
+   "parentObject": "MT2.palletClamp"
+  },
+  {
+   "id": "MT2.column",
+   "descr": "column",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    1.0,
+    -4.205
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#column",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.spindleHead",
+   "descr": "spindleHead",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.18,
+    0.65
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#spindle_head",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.column",
+   "parentObject": "MT2.column"
+  },
+  {
+   "id": "MT2.spindle",
+   "descr": "spindle",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.54
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#spindle",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.spindleHead",
+   "parentObject": "MT2.spindleHead"
+  },
+  {
+   "id": "MT2.tcDoor",
+   "descr": "tcDoor",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    1.56,
+    3.0,
+    -2.85
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#tc_door",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.tcAxial",
+   "descr": "tcAxial",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    1.69,
+    2.18,
+    -2.975
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#tc_axial",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.tcArm",
+   "descr": "tcArm",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#tc_arm",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.tcAxial",
+   "parentObject": "MT2.tcAxial"
+  },
+  {
+   "id": "MT2.operatorDoor",
+   "descr": "operatorDoor",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -1.6,
+    1.6,
+    -2.44
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#operator_door",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.magLoader",
+   "descr": "magLoader",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    3.82,
+    3.38,
+    -2.225
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#mag_loader",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.magLoaderZ",
+   "descr": "magLoaderZ",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    -1.2,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#mag_loader_z",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.magLoader",
+   "parentObject": "MT2.magLoader"
+  },
+  {
+   "id": "MT2.magLoaderY",
+   "descr": "magLoaderY",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -0.44,
+    0.0,
+    -0.3
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#mag_loader_y",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.magLoaderZ",
+   "parentObject": "MT2.magLoaderZ"
+  },
+  {
+   "id": "MT2.magDrawer",
+   "descr": "magDrawer",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    4.02,
+    0.46,
+    -1.525
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#mag_load_drawer",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.spindleTool",
+   "descr": "spindleTool",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.04
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#spindle_tool",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.spindle",
+   "parentObject": "MT2.spindle"
+  },
+  {
+   "id": "MT2.tcToolNew",
+   "descr": "tcToolNew",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    1.09,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#tc_tool_new",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.tcArm",
+   "parentObject": "MT2.tcArm"
+  },
+  {
+   "id": "RACK",
+   "descr": "pallet rack 2 levels x 17 slots",
+   "type": "https://w3id.org/ontoeng/factory#StorageElement",
+   "position": [
+    20.8,
+    0.0,
+    1.4
+   ],
+   "rotation": [
+    0.0,
+    3.1416,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_rack_2L_17S.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "RACK.L1_S1",
+   "descr": "rack level 1 slot 1",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    0.0,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S2",
+   "descr": "rack level 1 slot 2",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    1.3,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S3",
+   "descr": "rack level 1 slot 3",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    2.6,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S4",
+   "descr": "rack level 1 slot 4",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    3.9,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S5",
+   "descr": "rack level 1 slot 5",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    5.2,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S6",
+   "descr": "rack level 1 slot 6",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    6.5,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S7",
+   "descr": "rack level 1 slot 7",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    7.8,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S8",
+   "descr": "rack level 1 slot 8",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    9.1,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S9",
+   "descr": "rack level 1 slot 9",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    10.4,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S10",
+   "descr": "rack level 1 slot 10",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    11.7,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S11",
+   "descr": "rack level 1 slot 11",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    13.0,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S12",
+   "descr": "rack level 1 slot 12",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    14.3,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S13",
+   "descr": "rack level 1 slot 13",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    15.6,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S14",
+   "descr": "rack level 1 slot 14",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    16.9,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S15",
+   "descr": "rack level 1 slot 15",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    18.2,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S16",
+   "descr": "rack level 1 slot 16",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    19.5,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L1_S17",
+   "descr": "rack level 1 slot 17",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    20.8,
+    0.9,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S1",
+   "descr": "rack level 2 slot 1",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    0.0,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S2",
+   "descr": "rack level 2 slot 2",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    1.3,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S3",
+   "descr": "rack level 2 slot 3",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    2.6,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S4",
+   "descr": "rack level 2 slot 4",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    3.9,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S5",
+   "descr": "rack level 2 slot 5",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    5.2,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S6",
+   "descr": "rack level 2 slot 6",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    6.5,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S7",
+   "descr": "rack level 2 slot 7",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    7.8,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S8",
+   "descr": "rack level 2 slot 8",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    9.1,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S9",
+   "descr": "rack level 2 slot 9",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    10.4,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S10",
+   "descr": "rack level 2 slot 10",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    11.7,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S11",
+   "descr": "rack level 2 slot 11",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    13.0,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S12",
+   "descr": "rack level 2 slot 12",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    14.3,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S13",
+   "descr": "rack level 2 slot 13",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    15.6,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S14",
+   "descr": "rack level 2 slot 14",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    16.9,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S15",
+   "descr": "rack level 2 slot 15",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    18.2,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S16",
+   "descr": "rack level 2 slot 16",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    19.5,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "RACK.L2_S17",
+   "descr": "rack level 2 slot 17",
+   "type": "https://w3id.org/ontoeng/factory#PalletPosition",
+   "position": [
+    20.8,
+    2.3,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
+   "id": "P01",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase10",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S9",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P01.partsIn",
+   "descr": "part00 parts on the phase10 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P01",
+   "parentObject": "P01"
+  },
+  {
+   "id": "P01.partsOut",
+   "descr": "part00 parts on the phase10 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P01",
+   "parentObject": "P01"
+  },
+  {
+   "id": "P02",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase10",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S16",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P02.partsIn",
+   "descr": "part00 parts on the phase10 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P02",
+   "parentObject": "P02"
+  },
+  {
+   "id": "P02.partsOut",
+   "descr": "part00 parts on the phase10 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P02",
+   "parentObject": "P02"
+  },
+  {
+   "id": "P03",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase10",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S3",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P03.partsIn",
+   "descr": "part00 parts on the phase10 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P03",
+   "parentObject": "P03"
+  },
+  {
+   "id": "P03.partsOut",
+   "descr": "part00 parts on the phase10 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P03",
+   "parentObject": "P03"
+  },
+  {
+   "id": "P04",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase10",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S12",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P04.partsIn",
+   "descr": "part00 parts on the phase10 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P04",
+   "parentObject": "P04"
+  },
+  {
+   "id": "P04.partsOut",
+   "descr": "part00 parts on the phase10 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P04",
+   "parentObject": "P04"
+  },
+  {
+   "id": "P05",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase10",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S11",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P05.partsIn",
+   "descr": "part00 parts on the phase10 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P05",
+   "parentObject": "P05"
+  },
+  {
+   "id": "P05.partsOut",
+   "descr": "part00 parts on the phase10 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P05",
+   "parentObject": "P05"
+  },
+  {
+   "id": "P06",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase10",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S14",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P06.partsIn",
+   "descr": "part00 parts on the phase10 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P06",
+   "parentObject": "P06"
+  },
+  {
+   "id": "P06.partsOut",
+   "descr": "part00 parts on the phase10 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P06",
+   "parentObject": "P06"
+  },
+  {
+   "id": "P07",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase20",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S5",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P07.partsIn",
+   "descr": "part00 parts on the phase20 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P07",
+   "parentObject": "P07"
+  },
+  {
+   "id": "P07.partsOut",
+   "descr": "part00 parts on the phase20 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P07",
+   "parentObject": "P07"
+  },
+  {
+   "id": "P08",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase20",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S9",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P08.partsIn",
+   "descr": "part00 parts on the phase20 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P08",
+   "parentObject": "P08"
+  },
+  {
+   "id": "P08.partsOut",
+   "descr": "part00 parts on the phase20 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P08",
+   "parentObject": "P08"
+  },
+  {
+   "id": "P09",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase20",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S12",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P09.partsIn",
+   "descr": "part00 parts on the phase20 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P09",
+   "parentObject": "P09"
+  },
+  {
+   "id": "P09.partsOut",
+   "descr": "part00 parts on the phase20 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P09",
+   "parentObject": "P09"
+  },
+  {
+   "id": "P10",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase20",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S10",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P10.partsIn",
+   "descr": "part00 parts on the phase20 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P10",
+   "parentObject": "P10"
+  },
+  {
+   "id": "P10.partsOut",
+   "descr": "part00 parts on the phase20 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P10",
+   "parentObject": "P10"
+  },
+  {
+   "id": "P11",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase20",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.apcPos1",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P11.partsIn",
+   "descr": "part00 parts on the phase20 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P11",
+   "parentObject": "P11"
+  },
+  {
+   "id": "P11.partsOut",
+   "descr": "part00 parts on the phase20 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P11",
+   "parentObject": "P11"
+  },
+  {
+   "id": "P12",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase20",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.apcPos1",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P12.partsIn",
+   "descr": "part00 parts on the phase20 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P12",
+   "parentObject": "P12"
+  },
+  {
+   "id": "P12.partsOut",
+   "descr": "part00 parts on the phase20 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P12",
+   "parentObject": "P12"
+  },
+  {
+   "id": "P13",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase30",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S14",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P13.partsIn",
+   "descr": "part00 parts on the phase30 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P13",
+   "parentObject": "P13"
+  },
+  {
+   "id": "P13.partsOut",
+   "descr": "part00 parts on the phase30 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P13",
+   "parentObject": "P13"
+  },
+  {
+   "id": "P14",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase30",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S11",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P14.partsIn",
+   "descr": "part00 parts on the phase30 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P14",
+   "parentObject": "P14"
+  },
+  {
+   "id": "P14.partsOut",
+   "descr": "part00 parts on the phase30 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P14",
+   "parentObject": "P14"
+  },
+  {
+   "id": "P15",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase30",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S4",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P15.partsIn",
+   "descr": "part00 parts on the phase30 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P15",
+   "parentObject": "P15"
+  },
+  {
+   "id": "P15.partsOut",
+   "descr": "part00 parts on the phase30 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P15",
+   "parentObject": "P15"
+  },
+  {
+   "id": "P16",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase30",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S8",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P16.partsIn",
+   "descr": "part00 parts on the phase30 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P16",
+   "parentObject": "P16"
+  },
+  {
+   "id": "P16.partsOut",
+   "descr": "part00 parts on the phase30 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P16",
+   "parentObject": "P16"
+  },
+  {
+   "id": "P17",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase30",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S13",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "P17.partsIn",
+   "descr": "part00 parts on the phase30 fixture, as loaded",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_in.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P17",
+   "parentObject": "P17"
+  },
+  {
+   "id": "P17.partsOut",
+   "descr": "part00 parts on the phase30 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P17",
+   "parentObject": "P17"
+  },
+  {
+   "id": "K01",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase10, no parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S17",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K02",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase10, no parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S7",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K03",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase10, machined parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S6",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K03.partsOut",
+   "descr": "part00 parts on the phase10 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K03",
+   "parentObject": "K03"
+  },
+  {
+   "id": "K04",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase10, machined parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S15",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K04.partsOut",
+   "descr": "part00 parts on the phase10 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase10_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K04",
+   "parentObject": "K04"
+  },
+  {
+   "id": "K05",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase20, no parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S16",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K06",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase20, no parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S7",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K07",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase20, machined parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S13",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K07.partsOut",
+   "descr": "part00 parts on the phase20 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K07",
+   "parentObject": "K07"
+  },
+  {
+   "id": "K08",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase20, machined parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S15",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K08.partsOut",
+   "descr": "part00 parts on the phase20 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase20_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K08",
+   "parentObject": "K08"
+  },
+  {
+   "id": "K09",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase30, no parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S6",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K10",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase30, no parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S10",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K11",
+   "descr": "pallet 630 x 630 with the part00 fixture for phase30, machined parts (parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S3",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K11.partsOut",
+   "descr": "part00 parts on the phase30 fixture, machined",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_part00_phase30_parts_out.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K11",
+   "parentObject": "K11"
+  },
+  {
+   "id": "K12",
+   "descr": "pallet 630 x 630 without fixture (spare, parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_630x630.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S8",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K13",
+   "descr": "pallet 630 x 630 without fixture (spare, parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_630x630.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L2_S5",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "K14",
+   "descr": "pallet 630 x 630 without fixture (spare, parked in the rack)",
+   "type": "https://w3id.org/ontoeng/factory#WorkholdingPallet",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_630x630.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK.L1_S2",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.station1",
+   "descr": "safety fence 2.2 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -2.6,
+    0.0,
+    -0.74
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_2.2m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.station2",
+   "descr": "safety fence 5.5 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    1.62,
+    0.0,
+    -0.74
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_5.5m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.station3",
+   "descr": "safety fence 3.04 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    10.28,
+    0.0,
+    -0.74
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_3.04m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.station4",
+   "descr": "safety fence 6.82 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    16.48,
+    0.0,
+    -0.74
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_6.82m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.back",
+   "descr": "safety fence 25.9 m with gate",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    23.3,
+    0.0,
+    2.45
+   ],
+   "rotation": [
+    0.0,
+    -3.1416,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_25.9m_gate.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.start",
+   "descr": "safety fence 3.19 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -2.6,
+    0.0,
+    2.45
+   ],
+   "rotation": [
+    0.0,
+    1.5708,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_3.19m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.end",
+   "descr": "safety fence 3.19 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    23.3,
+    0.0,
+    -0.74
+   ],
+   "rotation": [
+    0.0,
+    -1.5708,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_3.19m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.MT1.mag1",
+   "descr": "safety fence 2.36 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    2.14,
+    0.0,
+    -3.1
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_2.36m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.MT1.mag2",
+   "descr": "safety fence 0.87 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    4.86,
+    0.0,
+    -3.1
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_0.87m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.MT1.mag3",
+   "descr": "safety fence 1.8 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    2.14,
+    0.0,
+    -3.1
+   ],
+   "rotation": [
+    0.0,
+    1.5708,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_1.8m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.MT1.mag4",
+   "descr": "safety fence 4.16 m with gate",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    2.14,
+    0.0,
+    -4.9
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_4.16m_gate.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.MT2.mag1",
+   "descr": "safety fence 2.36 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    21.46,
+    0.0,
+    -3.1
+   ],
+   "rotation": [
+    0.0,
+    -3.1416,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_2.36m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.MT2.mag2",
+   "descr": "safety fence 0.87 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    18.74,
+    0.0,
+    -3.1
+   ],
+   "rotation": [
+    0.0,
+    -3.1416,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_0.87m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.MT2.mag3",
+   "descr": "safety fence 1.8 m",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    21.46,
+    0.0,
+    -3.1
+   ],
+   "rotation": [
+    0.0,
+    1.5708,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_1.8m.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "fence.MT2.mag4",
+   "descr": "safety fence 4.16 m with gate",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    21.46,
+    0.0,
+    -4.9
+   ],
+   "rotation": [
+    0.0,
+    -3.1416,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "fence_4.16m_gate.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ]
+  },
+  {
+   "id": "MT1.toolB",
+   "descr": "tool in gripper B of the MT1 tool changer",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -1.09,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "tool_holder.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1.tcArm",
+   "parentObject": "MT1.tcArm"
+  },
+  {
+   "id": "MT1.toolP",
+   "descr": "tool in a pocket of the MT1 side magazine",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -4.375,
+    2.65,
+    -2.975
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "tool_holder.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT2.toolB",
+   "descr": "tool in gripper B of the MT2 tool changer",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    1.09,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "tool_holder.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2.tcArm",
+   "parentObject": "MT2.tcArm"
+  },
+  {
+   "id": "MT2.toolP",
+   "descr": "tool in a pocket of the MT2 side magazine",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    4.895,
+    2.65,
+    -2.975
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "tool_holder.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  }
+ ]
+}
