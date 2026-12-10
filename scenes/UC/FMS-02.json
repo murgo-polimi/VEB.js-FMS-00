@@ -1158,9 +1158,9 @@
    "descr": "magLoader",
    "type": "https://w3id.org/ontoeng/factory#Artifact",
    "position": [
-    -3.82,
+    -0.8,
     3.38,
-    -2.225
+    0.75
    ],
    "rotation": [
     0.0,
@@ -1227,9 +1227,9 @@
    "descr": "magDrawer",
    "type": "https://w3id.org/ontoeng/factory#Artifact",
    "position": [
-    -4.02,
+    -1.0,
     0.46,
-    -1.525
+    1.45
    ],
    "rotation": [
     0.0,
@@ -1671,9 +1671,9 @@
    "descr": "magLoader",
    "type": "https://w3id.org/ontoeng/factory#Artifact",
    "position": [
-    3.82,
+    0.8,
     3.38,
-    -2.225
+    0.75
    ],
    "rotation": [
     0.0,
@@ -1740,9 +1740,9 @@
    "descr": "magDrawer",
    "type": "https://w3id.org/ontoeng/factory#Artifact",
    "position": [
-    4.02,
+    1.0,
     0.46,
-    -1.525
+    1.45
    ],
    "rotation": [
     0.0,
