@@ -233,7 +233,63 @@
   "K14.label",
   "RACK.labels",
   "MT1.label",
-  "MT2.label"
+  "MT2.label",
+  "MT1.xcov_L_0",
+  "MT1.xcov_L_1",
+  "MT1.xcov_L_2",
+  "MT1.xcov_L_3",
+  "MT1.xcov_L_4",
+  "MT1.xcov_L_5",
+  "MT1.xcov_L_6",
+  "MT1.xcov_R_0",
+  "MT1.xcov_R_1",
+  "MT1.xcov_R_2",
+  "MT1.xcov_R_3",
+  "MT1.xcov_R_4",
+  "MT1.xcov_R_5",
+  "MT1.xcov_R_6",
+  "MT1.ycov_D_0",
+  "MT1.ycov_D_1",
+  "MT1.ycov_D_2",
+  "MT1.ycov_D_3",
+  "MT1.ycov_D_4",
+  "MT1.ycov_D_5",
+  "MT1.ycov_D_6",
+  "MT1.ycov_D_7",
+  "MT1.ycov_D_8",
+  "MT1.ycov_D_9",
+  "MT1.ycov_U_0",
+  "MT1.ycov_U_1",
+  "MT1.ycov_U_2",
+  "MT1.ycov_U_3",
+  "MT2.xcov_L_0",
+  "MT2.xcov_L_1",
+  "MT2.xcov_L_2",
+  "MT2.xcov_L_3",
+  "MT2.xcov_L_4",
+  "MT2.xcov_L_5",
+  "MT2.xcov_L_6",
+  "MT2.xcov_R_0",
+  "MT2.xcov_R_1",
+  "MT2.xcov_R_2",
+  "MT2.xcov_R_3",
+  "MT2.xcov_R_4",
+  "MT2.xcov_R_5",
+  "MT2.xcov_R_6",
+  "MT2.ycov_D_0",
+  "MT2.ycov_D_1",
+  "MT2.ycov_D_2",
+  "MT2.ycov_D_3",
+  "MT2.ycov_D_4",
+  "MT2.ycov_D_5",
+  "MT2.ycov_D_6",
+  "MT2.ycov_D_7",
+  "MT2.ycov_D_8",
+  "MT2.ycov_D_9",
+  "MT2.ycov_U_0",
+  "MT2.ycov_U_1",
+  "MT2.ycov_U_2",
+  "MT2.ycov_U_3"
  ],
  "assets": [
   {
@@ -5361,6 +5417,1294 @@
    ],
    "placementRelTo": "MT2",
    "parentObject": "MT2"
+  },
+  {
+   "id": "MT1.xcov_L_0",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_0",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_L_0",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -1.3895,
+    0.955,
+    -3.743
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.xcov_L_1",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_1",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_L_1",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10199999999999987,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_L_0",
+   "parentObject": "MT1.xcov_L_0"
+  },
+  {
+   "id": "MT1.xcov_L_2",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_2",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_L_2",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10199999999999987,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_L_1",
+   "parentObject": "MT1.xcov_L_1"
+  },
+  {
+   "id": "MT1.xcov_L_3",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_3",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_L_3",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10200000000000031,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_L_2",
+   "parentObject": "MT1.xcov_L_2"
+  },
+  {
+   "id": "MT1.xcov_L_4",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_4",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_L_4",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10199999999999976,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_L_3",
+   "parentObject": "MT1.xcov_L_3"
+  },
+  {
+   "id": "MT1.xcov_L_5",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_5",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_L_5",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10200000000000009,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_L_4",
+   "parentObject": "MT1.xcov_L_4"
+  },
+  {
+   "id": "MT1.xcov_L_6",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_6",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_L_6",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10199999999999998,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_L_5",
+   "parentObject": "MT1.xcov_L_5"
+  },
+  {
+   "id": "MT1.xcov_R_0",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_0",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_R_0",
+     "unit": 1
+    }
+   ],
+   "position": [
+    1.3895,
+    0.955,
+    -3.743
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT1.xcov_R_1",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_1",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_R_1",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10199999999999987,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_R_0",
+   "parentObject": "MT1.xcov_R_0"
+  },
+  {
+   "id": "MT1.xcov_R_2",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_2",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_R_2",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10199999999999987,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_R_1",
+   "parentObject": "MT1.xcov_R_1"
+  },
+  {
+   "id": "MT1.xcov_R_3",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_3",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_R_3",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10200000000000031,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_R_2",
+   "parentObject": "MT1.xcov_R_2"
+  },
+  {
+   "id": "MT1.xcov_R_4",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_4",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_R_4",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10199999999999976,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_R_3",
+   "parentObject": "MT1.xcov_R_3"
+  },
+  {
+   "id": "MT1.xcov_R_5",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_5",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_R_5",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10200000000000009,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_R_4",
+   "parentObject": "MT1.xcov_R_4"
+  },
+  {
+   "id": "MT1.xcov_R_6",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_6",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#xcov_R_6",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10199999999999998,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.xcov_R_5",
+   "parentObject": "MT1.xcov_R_5"
+  },
+  {
+   "id": "MT1.ycov_D_0",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_0",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_D_0",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    -0.20900000000000007,
+    0.5840000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.column",
+   "parentObject": "MT1.column"
+  },
+  {
+   "id": "MT1.ycov_D_1",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_1",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_D_1",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_D_0",
+   "parentObject": "MT1.ycov_D_0"
+  },
+  {
+   "id": "MT1.ycov_D_2",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_2",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_D_2",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111112848,
+    0.010000000000000231
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_D_1",
+   "parentObject": "MT1.ycov_D_1"
+  },
+  {
+   "id": "MT1.ycov_D_3",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_3",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_D_3",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_D_2",
+   "parentObject": "MT1.ycov_D_2"
+  },
+  {
+   "id": "MT1.ycov_D_4",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_4",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_D_4",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.010000000000000231
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_D_3",
+   "parentObject": "MT1.ycov_D_3"
+  },
+  {
+   "id": "MT1.ycov_D_5",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_5",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_D_5",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_D_4",
+   "parentObject": "MT1.ycov_D_4"
+  },
+  {
+   "id": "MT1.ycov_D_6",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_6",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_D_6",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111112848,
+    0.010000000000000231
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_D_5",
+   "parentObject": "MT1.ycov_D_5"
+  },
+  {
+   "id": "MT1.ycov_D_7",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_7",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_D_7",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_D_6",
+   "parentObject": "MT1.ycov_D_6"
+  },
+  {
+   "id": "MT1.ycov_D_8",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_8",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_D_8",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.010000000000000231
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_D_7",
+   "parentObject": "MT1.ycov_D_7"
+  },
+  {
+   "id": "MT1.ycov_D_9",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_9",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_D_9",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_D_8",
+   "parentObject": "MT1.ycov_D_8"
+  },
+  {
+   "id": "MT1.ycov_U_0",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_U_0",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_U_0",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    1.7115,
+    0.5840000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.column",
+   "parentObject": "MT1.column"
+  },
+  {
+   "id": "MT1.ycov_U_1",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_U_1",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_U_1",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    -0.33666666666666645,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_U_0",
+   "parentObject": "MT1.ycov_U_0"
+  },
+  {
+   "id": "MT1.ycov_U_2",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_U_2",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_U_2",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    -0.3366666666666669,
+    0.010000000000000231
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_U_1",
+   "parentObject": "MT1.ycov_U_1"
+  },
+  {
+   "id": "MT1.ycov_U_3",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_U_3",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#ycov_U_3",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    -0.33666666666666667,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT1.ycov_U_2",
+   "parentObject": "MT1.ycov_U_2"
+  },
+  {
+   "id": "MT2.xcov_L_0",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_0",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_L_0",
+     "unit": 1
+    }
+   ],
+   "position": [
+    1.3895,
+    0.955,
+    -3.743
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.xcov_L_1",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_1",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_L_1",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10199999999999987,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_L_0",
+   "parentObject": "MT2.xcov_L_0"
+  },
+  {
+   "id": "MT2.xcov_L_2",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_2",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_L_2",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10199999999999987,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_L_1",
+   "parentObject": "MT2.xcov_L_1"
+  },
+  {
+   "id": "MT2.xcov_L_3",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_3",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_L_3",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10200000000000031,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_L_2",
+   "parentObject": "MT2.xcov_L_2"
+  },
+  {
+   "id": "MT2.xcov_L_4",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_4",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_L_4",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10199999999999976,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_L_3",
+   "parentObject": "MT2.xcov_L_3"
+  },
+  {
+   "id": "MT2.xcov_L_5",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_5",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_L_5",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10200000000000009,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_L_4",
+   "parentObject": "MT2.xcov_L_4"
+  },
+  {
+   "id": "MT2.xcov_L_6",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_L_6",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_L_6",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -0.10199999999999998,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_L_5",
+   "parentObject": "MT2.xcov_L_5"
+  },
+  {
+   "id": "MT2.xcov_R_0",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_0",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_R_0",
+     "unit": 1
+    }
+   ],
+   "position": [
+    -1.3895,
+    0.955,
+    -3.743
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "MT2.xcov_R_1",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_1",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_R_1",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10199999999999987,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_R_0",
+   "parentObject": "MT2.xcov_R_0"
+  },
+  {
+   "id": "MT2.xcov_R_2",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_2",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_R_2",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10199999999999987,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_R_1",
+   "parentObject": "MT2.xcov_R_1"
+  },
+  {
+   "id": "MT2.xcov_R_3",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_3",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_R_3",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10200000000000031,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_R_2",
+   "parentObject": "MT2.xcov_R_2"
+  },
+  {
+   "id": "MT2.xcov_R_4",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_4",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_R_4",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10199999999999976,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_R_3",
+   "parentObject": "MT2.xcov_R_3"
+  },
+  {
+   "id": "MT2.xcov_R_5",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_5",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_R_5",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10200000000000009,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_R_4",
+   "parentObject": "MT2.xcov_R_4"
+  },
+  {
+   "id": "MT2.xcov_R_6",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate xcov_R_6",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#xcov_R_6",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.10199999999999998,
+    0.0,
+    0.01200000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.xcov_R_5",
+   "parentObject": "MT2.xcov_R_5"
+  },
+  {
+   "id": "MT2.ycov_D_0",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_0",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_D_0",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    -0.20900000000000007,
+    0.5840000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.column",
+   "parentObject": "MT2.column"
+  },
+  {
+   "id": "MT2.ycov_D_1",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_1",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_D_1",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_D_0",
+   "parentObject": "MT2.ycov_D_0"
+  },
+  {
+   "id": "MT2.ycov_D_2",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_2",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_D_2",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111112848,
+    0.010000000000000231
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_D_1",
+   "parentObject": "MT2.ycov_D_1"
+  },
+  {
+   "id": "MT2.ycov_D_3",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_3",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_D_3",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_D_2",
+   "parentObject": "MT2.ycov_D_2"
+  },
+  {
+   "id": "MT2.ycov_D_4",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_4",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_D_4",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.010000000000000231
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_D_3",
+   "parentObject": "MT2.ycov_D_3"
+  },
+  {
+   "id": "MT2.ycov_D_5",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_5",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_D_5",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_D_4",
+   "parentObject": "MT2.ycov_D_4"
+  },
+  {
+   "id": "MT2.ycov_D_6",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_6",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_D_6",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111112848,
+    0.010000000000000231
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_D_5",
+   "parentObject": "MT2.ycov_D_5"
+  },
+  {
+   "id": "MT2.ycov_D_7",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_7",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_D_7",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_D_6",
+   "parentObject": "MT2.ycov_D_6"
+  },
+  {
+   "id": "MT2.ycov_D_8",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_8",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_D_8",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.010000000000000231
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_D_7",
+   "parentObject": "MT2.ycov_D_7"
+  },
+  {
+   "id": "MT2.ycov_D_9",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_D_9",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_D_9",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0011111111111110628,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_D_8",
+   "parentObject": "MT2.ycov_D_8"
+  },
+  {
+   "id": "MT2.ycov_U_0",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_U_0",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_U_0",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    1.7115,
+    0.5840000000000001
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.column",
+   "parentObject": "MT2.column"
+  },
+  {
+   "id": "MT2.ycov_U_1",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_U_1",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_U_1",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    -0.33666666666666645,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_U_0",
+   "parentObject": "MT2.ycov_U_0"
+  },
+  {
+   "id": "MT2.ycov_U_2",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_U_2",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_U_2",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    -0.3366666666666669,
+    0.010000000000000231
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_U_1",
+   "parentObject": "MT2.ycov_U_1"
+  },
+  {
+   "id": "MT2.ycov_U_3",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "telescopic cover plate ycov_U_3",
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#ycov_U_3",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    -0.33666666666666667,
+    0.009999999999999787
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "MT2.ycov_U_2",
+   "parentObject": "MT2.ycov_U_2"
   }
  ]
 }
