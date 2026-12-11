@@ -231,7 +231,9 @@
   "K12.label",
   "K13.label",
   "K14.label",
-  "RACK.labels"
+  "RACK.labels",
+  "MT1.label",
+  "MT2.label"
  ],
  "assets": [
   {
@@ -5313,6 +5315,52 @@
    ],
    "placementRelTo": "RACK",
    "parentObject": "RACK"
+  },
+  {
+   "id": "MT1.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "name plate MT1",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_MT1.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT2.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "name plate MT2",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_MT2.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
   }
  ]
 }
