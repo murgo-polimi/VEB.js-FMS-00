@@ -289,7 +289,8 @@
   "MT2.ycov_U_0",
   "MT2.ycov_U_1",
   "MT2.ycov_U_2",
-  "MT2.ycov_U_3"
+  "MT2.ycov_U_3",
+  "RGV.forkMid"
  ],
  "assets": [
   {
@@ -6705,6 +6706,29 @@
    ],
    "placementRelTo": "MT2.ycov_U_2",
    "parentObject": "MT2.ycov_U_2"
+  },
+  {
+   "id": "RGV.forkMid",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "RGV telescopic fork, middle stage",
+   "representations": [
+    {
+     "file": "rgv_stacker.glb#rgv_fork_mid",
+     "unit": 1
+    }
+   ],
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "placementRelTo": "RGV.lift",
+   "parentObject": "RGV.lift"
   }
  ]
 }
