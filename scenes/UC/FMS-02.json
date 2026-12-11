@@ -199,7 +199,39 @@
   "MT1.toolB",
   "MT1.toolP",
   "MT2.toolB",
-  "MT2.toolP"
+  "MT2.toolP",
+  "P01.label",
+  "P02.label",
+  "P03.label",
+  "P04.label",
+  "P05.label",
+  "P06.label",
+  "P07.label",
+  "P08.label",
+  "P09.label",
+  "P10.label",
+  "P11.label",
+  "P12.label",
+  "P13.label",
+  "P14.label",
+  "P15.label",
+  "P16.label",
+  "P17.label",
+  "K01.label",
+  "K02.label",
+  "K03.label",
+  "K04.label",
+  "K05.label",
+  "K06.label",
+  "K07.label",
+  "K08.label",
+  "K09.label",
+  "K10.label",
+  "K11.label",
+  "K12.label",
+  "K13.label",
+  "K14.label",
+  "RACK.labels"
  ],
  "assets": [
   {
@@ -4545,6 +4577,742 @@
    ],
    "placementRelTo": "MT2",
    "parentObject": "MT2"
+  },
+  {
+   "id": "P01.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P01",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P01.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P01",
+   "parentObject": "P01"
+  },
+  {
+   "id": "P02.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P02",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P02.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P02",
+   "parentObject": "P02"
+  },
+  {
+   "id": "P03.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P03",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P03.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P03",
+   "parentObject": "P03"
+  },
+  {
+   "id": "P04.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P04",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P04.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P04",
+   "parentObject": "P04"
+  },
+  {
+   "id": "P05.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P05",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P05.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P05",
+   "parentObject": "P05"
+  },
+  {
+   "id": "P06.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P06",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P06.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P06",
+   "parentObject": "P06"
+  },
+  {
+   "id": "P07.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P07",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P07.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P07",
+   "parentObject": "P07"
+  },
+  {
+   "id": "P08.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P08",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P08.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P08",
+   "parentObject": "P08"
+  },
+  {
+   "id": "P09.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P09",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P09.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P09",
+   "parentObject": "P09"
+  },
+  {
+   "id": "P10.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P10",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P10",
+   "parentObject": "P10"
+  },
+  {
+   "id": "P11.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P11",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P11.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P11",
+   "parentObject": "P11"
+  },
+  {
+   "id": "P12.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P12",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P12.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P12",
+   "parentObject": "P12"
+  },
+  {
+   "id": "P13.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P13",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P13.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P13",
+   "parentObject": "P13"
+  },
+  {
+   "id": "P14.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P14",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P14.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P14",
+   "parentObject": "P14"
+  },
+  {
+   "id": "P15.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P15",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P15.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P15",
+   "parentObject": "P15"
+  },
+  {
+   "id": "P16.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P16",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P16.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P16",
+   "parentObject": "P16"
+  },
+  {
+   "id": "P17.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label P17",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_P17.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "P17",
+   "parentObject": "P17"
+  },
+  {
+   "id": "K01.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K01",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K01.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K01",
+   "parentObject": "K01"
+  },
+  {
+   "id": "K02.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K02",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K02.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K02",
+   "parentObject": "K02"
+  },
+  {
+   "id": "K03.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K03",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K03.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K03",
+   "parentObject": "K03"
+  },
+  {
+   "id": "K04.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K04",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K04.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K04",
+   "parentObject": "K04"
+  },
+  {
+   "id": "K05.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K05",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K05.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K05",
+   "parentObject": "K05"
+  },
+  {
+   "id": "K06.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K06",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K06.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K06",
+   "parentObject": "K06"
+  },
+  {
+   "id": "K07.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K07",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K07.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K07",
+   "parentObject": "K07"
+  },
+  {
+   "id": "K08.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K08",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K08.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K08",
+   "parentObject": "K08"
+  },
+  {
+   "id": "K09.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K09",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K09.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K09",
+   "parentObject": "K09"
+  },
+  {
+   "id": "K10.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K10",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K10.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K10",
+   "parentObject": "K10"
+  },
+  {
+   "id": "K11.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K11",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K11.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K11",
+   "parentObject": "K11"
+  },
+  {
+   "id": "K12.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K12",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K12.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K12",
+   "parentObject": "K12"
+  },
+  {
+   "id": "K13.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K13",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K13.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K13",
+   "parentObject": "K13"
+  },
+  {
+   "id": "K14.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "label K14",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_K14.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "K14",
+   "parentObject": "K14"
+  },
+  {
+   "id": "RACK.labels",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "rack slot labels",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_rack_2L_17S_labels.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
   }
  ]
 }
