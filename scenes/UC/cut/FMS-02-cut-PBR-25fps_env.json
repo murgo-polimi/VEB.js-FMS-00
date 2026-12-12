@@ -134,6 +134,36 @@
     0
    ],
    "speed": 0.2
+  },
+  {
+   "id": "camera.machiningMT1",
+   "type": "FreeCamera",
+   "position": [
+    9.28,
+    1.72,
+    -4.675
+   ],
+   "rotation": [
+    0.4798,
+    -0.7328,
+    0
+   ],
+   "speed": 0.02
+  },
+  {
+   "id": "camera.machiningMT2",
+   "type": "FreeCamera",
+   "position": [
+    14.64,
+    1.72,
+    -4.675
+   ],
+   "rotation": [
+    0.4798,
+    0.7328,
+    0
+   ],
+   "speed": 0.02
   }
  ],
  "lights": [
