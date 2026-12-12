@@ -290,7 +290,9 @@
   "MT2.ycov_U_1",
   "MT2.ycov_U_2",
   "MT2.ycov_U_3",
-  "RGV.forkMid"
+  "RGV.forkMid",
+  "MT1.statusLed",
+  "MT2.statusLed"
  ],
  "assets": [
   {
@@ -6729,6 +6731,52 @@
    ],
    "placementRelTo": "RGV.lift",
    "parentObject": "RGV.lift"
+  },
+  {
+   "id": "MT1.statusLed",
+   "descr": "status light (LED bar)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#apc_housing__led_green",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT2.statusLed",
+   "descr": "status light (LED bar)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#apc_housing__led_green",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
   }
  ]
 }
