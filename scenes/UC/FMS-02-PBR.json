@@ -292,7 +292,8 @@
   "MT2.ycov_U_1",
   "MT2.ycov_U_2",
   "MT2.ycov_U_3",
-  "RGV.forkMid"
+  "RGV.forkMid",
+  "LU1.operator"
  ],
  "assets": [
   {
@@ -6777,6 +6778,29 @@
    ],
    "placementRelTo": "RGV.lift",
    "parentObject": "RGV.lift"
+  },
+  {
+   "id": "LU1.operator",
+   "descr": "operator of the L/U station",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    -1.45
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "operator.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "LU1",
+   "parentObject": "LU1"
   }
  ]
 }
