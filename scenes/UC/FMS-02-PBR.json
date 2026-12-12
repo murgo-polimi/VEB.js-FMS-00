@@ -30,6 +30,9 @@
   "LU1.turntable",
   "LU1.palletPos",
   "LU1.door",
+  "LU1.operator",
+  "LU1.operator.armL",
+  "LU1.operator.armR",
   "MT1",
   "MT1.apcChanger",
   "MT1.apcPos1",
@@ -292,8 +295,7 @@
   "MT2.ycov_U_1",
   "MT2.ycov_U_2",
   "MT2.ycov_U_3",
-  "RGV.forkMid",
-  "LU1.operator"
+  "RGV.forkMid"
  ],
  "assets": [
   {
@@ -871,6 +873,75 @@
    ],
    "placementRelTo": "LU1",
    "parentObject": "LU1"
+  },
+  {
+   "id": "LU1.operator",
+   "descr": "operator of the L/U station",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.62,
+    0.0,
+    -1.95
+   ],
+   "rotation": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "operator.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "LU1",
+   "parentObject": "LU1"
+  },
+  {
+   "id": "LU1.operator.armL",
+   "descr": "operator armL",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    -0.22,
+    1.47,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "operator.glb#arm_L",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "LU1.operator",
+   "parentObject": "LU1.operator"
+  },
+  {
+   "id": "LU1.operator.armR",
+   "descr": "operator armR",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.22,
+    1.47,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "operator.glb#arm_R",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "LU1.operator",
+   "parentObject": "LU1.operator"
   },
   {
    "id": "MT1",
@@ -6778,29 +6849,6 @@
    ],
    "placementRelTo": "RGV.lift",
    "parentObject": "RGV.lift"
-  },
-  {
-   "id": "LU1.operator",
-   "descr": "operator of the L/U station",
-   "type": "https://w3id.org/ontoeng/factory#Artifact",
-   "position": [
-    0.0,
-    0.0,
-    -1.45
-   ],
-   "rotation": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "representations": [
-    {
-     "file": "operator.glb",
-     "unit": 1
-    }
-   ],
-   "placementRelTo": "LU1",
-   "parentObject": "LU1"
   }
  ]
 }
