@@ -53,6 +53,7 @@
   "MT1.magDrawer",
   "MT1.spindleTool",
   "MT1.tcToolNew",
+  "MT1.statusLed",
   "MT2",
   "MT2.apcChanger",
   "MT2.apcPos1",
@@ -76,6 +77,7 @@
   "MT2.magDrawer",
   "MT2.spindleTool",
   "MT2.tcToolNew",
+  "MT2.statusLed",
   "RACK",
   "RACK.L1_S1",
   "RACK.L1_S2",
@@ -200,6 +202,9 @@
   "MT1.toolP",
   "MT2.toolB",
   "MT2.toolP",
+  "MT1.label",
+  "MT2.label",
+  "RACK.labels",
   "P01.label",
   "P02.label",
   "P03.label",
@@ -231,9 +236,6 @@
   "K12.label",
   "K13.label",
   "K14.label",
-  "RACK.labels",
-  "MT1.label",
-  "MT2.label",
   "MT1.xcov_L_0",
   "MT1.xcov_L_1",
   "MT1.xcov_L_2",
@@ -290,9 +292,7 @@
   "MT2.ycov_U_1",
   "MT2.ycov_U_2",
   "MT2.ycov_U_3",
-  "RGV.forkMid",
-  "MT1.statusLed",
-  "MT2.statusLed"
+  "RGV.forkMid"
  ],
  "assets": [
   {
@@ -1385,6 +1385,29 @@
    "parentObject": "MT1.tcArm"
   },
   {
+   "id": "MT1.statusLed",
+   "descr": "status light (LED bar)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#apc_housing__led_green",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
    "id": "MT2",
    "descr": "MT2 - HMC X1200 4-axis with 2-module side tool magazine, left-hand (operator side toward -x)",
    "type": "https://w3id.org/ontoeng/factory#MachineTool",
@@ -1896,6 +1919,29 @@
    ],
    "placementRelTo": "MT2.tcArm",
    "parentObject": "MT2.tcArm"
+  },
+  {
+   "id": "MT2.statusLed",
+   "descr": "status light (LED bar)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#apc_housing__led_green",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
   },
   {
    "id": "RACK",
@@ -3230,7 +3276,7 @@
      "unit": 1
     }
    ],
-   "placementRelTo": "MT2.apcPos1",
+   "placementRelTo": "RACK.L2_S4",
    "assignmentTo": [
     "FMS"
    ]
@@ -3301,7 +3347,7 @@
      "unit": 1
     }
    ],
-   "placementRelTo": "MT1.apcPos1",
+   "placementRelTo": "RACK.L2_S17",
    "assignmentTo": [
     "FMS"
    ]
@@ -4640,6 +4686,75 @@
    "parentObject": "MT2"
   },
   {
+   "id": "MT1.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "name plate MT1",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_MT1.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT1",
+   "parentObject": "MT1"
+  },
+  {
+   "id": "MT2.label",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "name plate MT2",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "label_MT2.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "MT2",
+   "parentObject": "MT2"
+  },
+  {
+   "id": "RACK.labels",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "descr": "rack slot labels",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "pallet_rack_2L_17S_labels.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "RACK",
+   "parentObject": "RACK"
+  },
+  {
    "id": "P01.label",
    "type": "https://w3id.org/ontoeng/factory#Artifact",
    "descr": "label P01",
@@ -5351,75 +5466,6 @@
    ],
    "placementRelTo": "K14",
    "parentObject": "K14"
-  },
-  {
-   "id": "RACK.labels",
-   "type": "https://w3id.org/ontoeng/factory#Artifact",
-   "descr": "rack slot labels",
-   "position": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rotation": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "representations": [
-    {
-     "file": "pallet_rack_2L_17S_labels.glb",
-     "unit": 1
-    }
-   ],
-   "placementRelTo": "RACK",
-   "parentObject": "RACK"
-  },
-  {
-   "id": "MT1.label",
-   "type": "https://w3id.org/ontoeng/factory#Artifact",
-   "descr": "name plate MT1",
-   "position": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rotation": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "representations": [
-    {
-     "file": "label_MT1.glb",
-     "unit": 1
-    }
-   ],
-   "placementRelTo": "MT1",
-   "parentObject": "MT1"
-  },
-  {
-   "id": "MT2.label",
-   "type": "https://w3id.org/ontoeng/factory#Artifact",
-   "descr": "name plate MT2",
-   "position": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rotation": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "representations": [
-    {
-     "file": "label_MT2.glb",
-     "unit": 1
-    }
-   ],
-   "placementRelTo": "MT2",
-   "parentObject": "MT2"
   },
   {
    "id": "MT1.xcov_L_0",
@@ -6731,52 +6777,6 @@
    ],
    "placementRelTo": "RGV.lift",
    "parentObject": "RGV.lift"
-  },
-  {
-   "id": "MT1.statusLed",
-   "descr": "status light (LED bar)",
-   "type": "https://w3id.org/ontoeng/factory#Artifact",
-   "position": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rotation": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "representations": [
-    {
-     "file": "hmc_x1200_4ax_white_right_sidemag2.glb#apc_housing__led_green",
-     "unit": 1
-    }
-   ],
-   "placementRelTo": "MT1",
-   "parentObject": "MT1"
-  },
-  {
-   "id": "MT2.statusLed",
-   "descr": "status light (LED bar)",
-   "type": "https://w3id.org/ontoeng/factory#Artifact",
-   "position": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rotation": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "representations": [
-    {
-     "file": "hmc_x1200_4ax_white_left_sidemag2.glb#apc_housing__led_green",
-     "unit": 1
-    }
-   ],
-   "placementRelTo": "MT2",
-   "parentObject": "MT2"
   }
  ]
 }
