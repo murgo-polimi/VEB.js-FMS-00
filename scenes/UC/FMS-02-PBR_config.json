@@ -15,5 +15,21 @@
   },
   "controller": {
     "loopInterval": 50
+  },
+  "gui": {
+    "profiles": {
+      "studente": {
+        "label": "Studente",
+        "description": "Navigazione, animazione con velocità di riproduzione, cambio camera e registrazione della camera",
+        "extends": "basic",
+        "show": [
+          "anim.speed",
+          "view.camera.next"
+        ],
+        "open": [
+          "anim"
+        ]
+      }
+    }
   }
 }
