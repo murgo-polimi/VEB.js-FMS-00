@@ -9712,6 +9712,256 @@
    ],
    "placementRelTo": "MT2.ycov_U_2",
    "parentObject": "MT2.ycov_U_2"
+  },
+  {
+   "id": "preload.led_bar_blue",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "led_bar_blue.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.led_bar_green",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "led_bar_green.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.led_lu_blue",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "led_lu_blue.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.led_lu_green",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "led_lu_green.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T102",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T102.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T103",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T103.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T104",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T104.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T105",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T105.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T106",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T106.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T107",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T107.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T202",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T202.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T203",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T203.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T204",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T204.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T205",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T205.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T206",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T206.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T207",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T207.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T208",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T208.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T209",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T209.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T210",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T210.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T212",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T212.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T301",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T301.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T302",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T302.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T306",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T306.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_T307",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_T307.glb",
+     "unit": 1
+    }
+   ]
+  },
+  {
+   "id": "preload.tool_none",
+   "descr": "not shown: loads the model of a later 'state' event",
+   "representations": [
+    {
+     "file": "tool_none.glb",
+     "unit": 1
+    }
+   ]
   }
  ]
 }
