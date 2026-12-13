@@ -44,6 +44,7 @@
   "LU1.turntable",
   "LU1.palletPos",
   "LU1.door",
+  "LU1.statusLed",
   "LU1.operator",
   "LU1.operator.armL",
   "LU1.operator.armR",
@@ -1208,6 +1209,24 @@
    "representations": [
     {
      "file": "lu_station_cyl.glb#lu_door",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "LU1.lu_base",
+   "parentObject": "LU1"
+  },
+  {
+   "id": "LU1.statusLed",
+   "descr": "L/U status light",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "lu_station_cyl.glb#lu_base__led_green",
      "unit": 1
     }
    ],
