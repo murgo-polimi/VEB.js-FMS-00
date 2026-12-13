@@ -16,34 +16,34 @@
    "speed": 0.4
   },
   {
-   "id": "camera.operatorSide",
+   "id": "camera.operator",
    "type": "FreeCamera",
    "position": [
-    10.5,
-    6.5,
-    -12.3
+    0.5,
+    1.7,
+    -2.45
    ],
    "rotation": [
-    0.35,
+    0.4,
     0,
     0
    ],
-   "speed": 0.4
+   "speed": 0.05
   },
   {
-   "id": "camera.hallOutside",
+   "id": "camera.top",
    "type": "FreeCamera",
    "position": [
-    46,
-    24,
-    40
+    10.4,
+    8.0,
+    -3.2
    ],
    "rotation": [
-    0.37,
-    -2.42,
+    1.5,
+    0,
     0
    ],
-   "speed": 0.6
+   "speed": 0.2
   },
   {
    "id": "camera.corridor",
@@ -65,11 +65,11 @@
    "type": "FreeCamera",
    "position": [
     12.4,
-    2.6,
-    -3.7
+    1.6,
+    -3.84
    ],
    "rotation": [
-    0.2,
+    0,
     -1.5708,
     0
    ],
@@ -80,11 +80,11 @@
    "type": "FreeCamera",
    "position": [
     11.2,
-    2.6,
-    -3.7
+    1.6,
+    -3.84
    ],
    "rotation": [
-    0.2,
+    0,
     1.5708,
     0
    ],
@@ -94,12 +94,12 @@
    "id": "camera.magazineMT1",
    "type": "FreeCamera",
    "position": [
-    4.5,
-    5.5,
-    1.5
+    4.2,
+    2.6,
+    -1.3
    ],
    "rotation": [
-    0.75,
+    0.25,
     3.1416,
     0
    ],
@@ -109,12 +109,12 @@
    "id": "camera.magazineMT2",
    "type": "FreeCamera",
    "position": [
-    19.1,
-    5.5,
-    1.5
+    19.4,
+    2.6,
+    -1.3
    ],
    "rotation": [
-    0.75,
+    0.25,
     3.1416,
     0
    ],

@@ -18,9 +18,9 @@
   },
   "gui": {
     "profiles": {
-      "studente": {
-        "label": "Studente",
-        "description": "Navigazione, animazione con velocità di riproduzione, cambio camera e registrazione della camera",
+      "student": {
+        "label": "Student",
+        "description": "Navigation, animation with playback speed, camera switching and camera recording",
         "extends": "basic",
         "show": [
           "anim.speed",
