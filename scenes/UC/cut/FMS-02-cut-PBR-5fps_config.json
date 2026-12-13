@@ -17,6 +17,9 @@
     "loopInterval": 50
   },
   "gui": {
+    "settings": {
+      "select.highlight": false
+    },
     "profiles": {
       "student": {
         "label": "Student",
