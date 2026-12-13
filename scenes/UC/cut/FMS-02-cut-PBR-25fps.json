@@ -8088,6 +8088,7266 @@
    }
   },
   {
+   "id": "phase20_95",
+   "descr": "part phase20#95 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#95",
+    "pallet": "P10",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_96",
+   "descr": "part phase20#96 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#96",
+    "pallet": "P10",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_97",
+   "descr": "part phase20#97 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#97",
+    "pallet": "P10",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_98",
+   "descr": "part phase20#98 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#98",
+    "pallet": "P10",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_99",
+   "descr": "part phase20#99 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#99",
+    "pallet": "P11",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_100",
+   "descr": "part phase20#100 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#100",
+    "pallet": "P11",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_101",
+   "descr": "part phase20#101 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#101",
+    "pallet": "P11",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_102",
+   "descr": "part phase20#102 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#102",
+    "pallet": "P11",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_103",
+   "descr": "part phase20#103 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#103",
+    "pallet": "P12",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_104",
+   "descr": "part phase20#104 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#104",
+    "pallet": "P12",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_105",
+   "descr": "part phase20#105 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#105",
+    "pallet": "P12",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_106",
+   "descr": "part phase20#106 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#106",
+    "pallet": "P12",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase30_107",
+   "descr": "part phase30#107 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#107",
+    "pallet": "P13",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_108",
+   "descr": "part phase30#108 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#108",
+    "pallet": "P13",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_109",
+   "descr": "part phase30#109 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#109",
+    "pallet": "P15",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_110",
+   "descr": "part phase30#110 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#110",
+    "pallet": "P15",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_111",
+   "descr": "part phase30#111 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#111",
+    "pallet": "P14",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_112",
+   "descr": "part phase30#112 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#112",
+    "pallet": "P14",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_113",
+   "descr": "part phase30#113 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#113",
+    "pallet": "P16",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_114",
+   "descr": "part phase30#114 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#114",
+    "pallet": "P16",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_115",
+   "descr": "part phase30#115 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#115",
+    "pallet": "P17",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_116",
+   "descr": "part phase30#116 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#116",
+    "pallet": "P17",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_117",
+   "descr": "part phase10#117 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#117",
+    "pallet": "P01",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_118",
+   "descr": "part phase10#118 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#118",
+    "pallet": "P01",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_119",
+   "descr": "part phase10#119 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#119",
+    "pallet": "P01",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_120",
+   "descr": "part phase10#120 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#120",
+    "pallet": "P01",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_121",
+   "descr": "part phase10#121 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#121",
+    "pallet": "P02",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_122",
+   "descr": "part phase10#122 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#122",
+    "pallet": "P02",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_123",
+   "descr": "part phase10#123 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#123",
+    "pallet": "P02",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_124",
+   "descr": "part phase10#124 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#124",
+    "pallet": "P02",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_125",
+   "descr": "part phase10#125 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#125",
+    "pallet": "P03",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_126",
+   "descr": "part phase10#126 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#126",
+    "pallet": "P03",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_127",
+   "descr": "part phase10#127 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#127",
+    "pallet": "P03",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_128",
+   "descr": "part phase10#128 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#128",
+    "pallet": "P03",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_129",
+   "descr": "part phase10#129 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#129",
+    "pallet": "P04",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_130",
+   "descr": "part phase10#130 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#130",
+    "pallet": "P04",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_131",
+   "descr": "part phase10#131 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#131",
+    "pallet": "P04",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_132",
+   "descr": "part phase10#132 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#132",
+    "pallet": "P04",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_133",
+   "descr": "part phase10#133 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#133",
+    "pallet": "P05",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_134",
+   "descr": "part phase10#134 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#134",
+    "pallet": "P05",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_135",
+   "descr": "part phase10#135 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#135",
+    "pallet": "P05",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_136",
+   "descr": "part phase10#136 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#136",
+    "pallet": "P05",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_137",
+   "descr": "part phase10#137 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#137",
+    "pallet": "P06",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_138",
+   "descr": "part phase10#138 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#138",
+    "pallet": "P06",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_139",
+   "descr": "part phase10#139 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#139",
+    "pallet": "P06",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_140",
+   "descr": "part phase10#140 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#140",
+    "pallet": "P06",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_141",
+   "descr": "part phase20#141 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#141",
+    "pallet": "P07",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_142",
+   "descr": "part phase20#142 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#142",
+    "pallet": "P07",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_143",
+   "descr": "part phase20#143 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#143",
+    "pallet": "P07",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_144",
+   "descr": "part phase20#144 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#144",
+    "pallet": "P07",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_145",
+   "descr": "part phase20#145 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#145",
+    "pallet": "P08",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_146",
+   "descr": "part phase20#146 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#146",
+    "pallet": "P08",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_147",
+   "descr": "part phase20#147 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#147",
+    "pallet": "P08",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_148",
+   "descr": "part phase20#148 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#148",
+    "pallet": "P08",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_149",
+   "descr": "part phase20#149 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#149",
+    "pallet": "P09",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_150",
+   "descr": "part phase20#150 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#150",
+    "pallet": "P09",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_151",
+   "descr": "part phase20#151 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#151",
+    "pallet": "P09",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_152",
+   "descr": "part phase20#152 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#152",
+    "pallet": "P09",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_153",
+   "descr": "part phase20#153 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#153",
+    "pallet": "P10",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_154",
+   "descr": "part phase20#154 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#154",
+    "pallet": "P10",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_155",
+   "descr": "part phase20#155 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#155",
+    "pallet": "P10",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_156",
+   "descr": "part phase20#156 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#156",
+    "pallet": "P10",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_157",
+   "descr": "part phase20#157 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#157",
+    "pallet": "P11",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_158",
+   "descr": "part phase20#158 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#158",
+    "pallet": "P11",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_159",
+   "descr": "part phase20#159 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#159",
+    "pallet": "P11",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_160",
+   "descr": "part phase20#160 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#160",
+    "pallet": "P11",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase30_161",
+   "descr": "part phase30#161 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#161",
+    "pallet": "P13",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_162",
+   "descr": "part phase30#162 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#162",
+    "pallet": "P13",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_163",
+   "descr": "part phase20#163 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#163",
+    "pallet": "P12",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_164",
+   "descr": "part phase20#164 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#164",
+    "pallet": "P12",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_165",
+   "descr": "part phase20#165 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#165",
+    "pallet": "P12",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_166",
+   "descr": "part phase20#166 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#166",
+    "pallet": "P12",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase30_167",
+   "descr": "part phase30#167 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#167",
+    "pallet": "P15",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_168",
+   "descr": "part phase30#168 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#168",
+    "pallet": "P15",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_169",
+   "descr": "part phase30#169 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#169",
+    "pallet": "P14",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_170",
+   "descr": "part phase30#170 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#170",
+    "pallet": "P14",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_171",
+   "descr": "part phase30#171 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#171",
+    "pallet": "P16",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_172",
+   "descr": "part phase30#172 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#172",
+    "pallet": "P16",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_173",
+   "descr": "part phase30#173 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#173",
+    "pallet": "P17",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_174",
+   "descr": "part phase30#174 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#174",
+    "pallet": "P17",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_175",
+   "descr": "part phase10#175 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#175",
+    "pallet": "P01",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_176",
+   "descr": "part phase10#176 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#176",
+    "pallet": "P01",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_177",
+   "descr": "part phase10#177 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#177",
+    "pallet": "P01",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_178",
+   "descr": "part phase10#178 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#178",
+    "pallet": "P01",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_179",
+   "descr": "part phase10#179 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#179",
+    "pallet": "P02",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_180",
+   "descr": "part phase10#180 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#180",
+    "pallet": "P02",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_181",
+   "descr": "part phase10#181 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#181",
+    "pallet": "P02",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_182",
+   "descr": "part phase10#182 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#182",
+    "pallet": "P02",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_183",
+   "descr": "part phase10#183 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#183",
+    "pallet": "P04",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_184",
+   "descr": "part phase10#184 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#184",
+    "pallet": "P04",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_185",
+   "descr": "part phase10#185 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#185",
+    "pallet": "P04",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_186",
+   "descr": "part phase10#186 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#186",
+    "pallet": "P04",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_187",
+   "descr": "part phase10#187 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#187",
+    "pallet": "P03",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_188",
+   "descr": "part phase10#188 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#188",
+    "pallet": "P03",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_189",
+   "descr": "part phase10#189 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#189",
+    "pallet": "P03",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_190",
+   "descr": "part phase10#190 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#190",
+    "pallet": "P03",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_191",
+   "descr": "part phase10#191 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#191",
+    "pallet": "P05",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_192",
+   "descr": "part phase10#192 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#192",
+    "pallet": "P05",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_193",
+   "descr": "part phase10#193 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#193",
+    "pallet": "P05",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_194",
+   "descr": "part phase10#194 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#194",
+    "pallet": "P05",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_195",
+   "descr": "part phase10#195 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#195",
+    "pallet": "P06",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_196",
+   "descr": "part phase10#196 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#196",
+    "pallet": "P06",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_197",
+   "descr": "part phase10#197 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#197",
+    "pallet": "P06",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_198",
+   "descr": "part phase10#198 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#198",
+    "pallet": "P06",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_199",
+   "descr": "part phase20#199 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#199",
+    "pallet": "P07",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_200",
+   "descr": "part phase20#200 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#200",
+    "pallet": "P07",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_201",
+   "descr": "part phase20#201 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#201",
+    "pallet": "P07",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_202",
+   "descr": "part phase20#202 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#202",
+    "pallet": "P07",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_203",
+   "descr": "part phase20#203 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#203",
+    "pallet": "P08",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_204",
+   "descr": "part phase20#204 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#204",
+    "pallet": "P08",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_205",
+   "descr": "part phase20#205 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#205",
+    "pallet": "P08",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_206",
+   "descr": "part phase20#206 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#206",
+    "pallet": "P08",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_207",
+   "descr": "part phase20#207 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#207",
+    "pallet": "P09",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_208",
+   "descr": "part phase20#208 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#208",
+    "pallet": "P09",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_209",
+   "descr": "part phase20#209 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#209",
+    "pallet": "P09",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_210",
+   "descr": "part phase20#210 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#210",
+    "pallet": "P09",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_211",
+   "descr": "part phase20#211 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#211",
+    "pallet": "P10",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_212",
+   "descr": "part phase20#212 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#212",
+    "pallet": "P10",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_213",
+   "descr": "part phase20#213 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#213",
+    "pallet": "P10",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_214",
+   "descr": "part phase20#214 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#214",
+    "pallet": "P10",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_215",
+   "descr": "part phase20#215 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#215",
+    "pallet": "P11",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_216",
+   "descr": "part phase20#216 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#216",
+    "pallet": "P11",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_217",
+   "descr": "part phase20#217 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#217",
+    "pallet": "P11",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_218",
+   "descr": "part phase20#218 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#218",
+    "pallet": "P11",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase30_219",
+   "descr": "part phase30#219 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#219",
+    "pallet": "P13",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_220",
+   "descr": "part phase30#220 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#220",
+    "pallet": "P13",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_221",
+   "descr": "part phase30#221 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#221",
+    "pallet": "P15",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_222",
+   "descr": "part phase30#222 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#222",
+    "pallet": "P15",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_223",
+   "descr": "part phase20#223 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#223",
+    "pallet": "P12",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_224",
+   "descr": "part phase20#224 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#224",
+    "pallet": "P12",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_225",
+   "descr": "part phase20#225 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#225",
+    "pallet": "P12",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_226",
+   "descr": "part phase20#226 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#226",
+    "pallet": "P12",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase30_227",
+   "descr": "part phase30#227 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#227",
+    "pallet": "P14",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_228",
+   "descr": "part phase30#228 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#228",
+    "pallet": "P14",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_229",
+   "descr": "part phase30#229 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#229",
+    "pallet": "P16",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_230",
+   "descr": "part phase30#230 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#230",
+    "pallet": "P16",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_231",
+   "descr": "part phase30#231 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#231",
+    "pallet": "P17",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_232",
+   "descr": "part phase30#232 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#232",
+    "pallet": "P17",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_233",
+   "descr": "part phase10#233 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#233",
+    "pallet": "P01",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_234",
+   "descr": "part phase10#234 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#234",
+    "pallet": "P01",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_235",
+   "descr": "part phase10#235 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#235",
+    "pallet": "P01",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_236",
+   "descr": "part phase10#236 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#236",
+    "pallet": "P01",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_237",
+   "descr": "part phase10#237 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#237",
+    "pallet": "P04",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_238",
+   "descr": "part phase10#238 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#238",
+    "pallet": "P04",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_239",
+   "descr": "part phase10#239 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#239",
+    "pallet": "P04",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_240",
+   "descr": "part phase10#240 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#240",
+    "pallet": "P04",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_241",
+   "descr": "part phase10#241 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#241",
+    "pallet": "P02",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_242",
+   "descr": "part phase10#242 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#242",
+    "pallet": "P02",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_243",
+   "descr": "part phase10#243 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#243",
+    "pallet": "P02",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_244",
+   "descr": "part phase10#244 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#244",
+    "pallet": "P02",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_245",
+   "descr": "part phase10#245 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#245",
+    "pallet": "P03",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_246",
+   "descr": "part phase10#246 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#246",
+    "pallet": "P03",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_247",
+   "descr": "part phase10#247 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#247",
+    "pallet": "P03",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_248",
+   "descr": "part phase10#248 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#248",
+    "pallet": "P03",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_249",
+   "descr": "part phase10#249 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#249",
+    "pallet": "P05",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_250",
+   "descr": "part phase10#250 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#250",
+    "pallet": "P05",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_251",
+   "descr": "part phase10#251 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#251",
+    "pallet": "P05",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_252",
+   "descr": "part phase10#252 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#252",
+    "pallet": "P05",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_253",
+   "descr": "part phase10#253 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#253",
+    "pallet": "P06",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_254",
+   "descr": "part phase10#254 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#254",
+    "pallet": "P06",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_255",
+   "descr": "part phase10#255 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#255",
+    "pallet": "P06",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_256",
+   "descr": "part phase10#256 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#256",
+    "pallet": "P06",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_257",
+   "descr": "part phase20#257 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#257",
+    "pallet": "P07",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_258",
+   "descr": "part phase20#258 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#258",
+    "pallet": "P07",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_259",
+   "descr": "part phase20#259 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#259",
+    "pallet": "P07",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_260",
+   "descr": "part phase20#260 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#260",
+    "pallet": "P07",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_261",
+   "descr": "part phase20#261 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#261",
+    "pallet": "P08",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_262",
+   "descr": "part phase20#262 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#262",
+    "pallet": "P08",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_263",
+   "descr": "part phase20#263 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#263",
+    "pallet": "P08",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_264",
+   "descr": "part phase20#264 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#264",
+    "pallet": "P08",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_265",
+   "descr": "part phase20#265 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#265",
+    "pallet": "P09",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_266",
+   "descr": "part phase20#266 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#266",
+    "pallet": "P09",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_267",
+   "descr": "part phase20#267 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#267",
+    "pallet": "P09",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_268",
+   "descr": "part phase20#268 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#268",
+    "pallet": "P09",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_269",
+   "descr": "part phase20#269 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#269",
+    "pallet": "P10",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_270",
+   "descr": "part phase20#270 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#270",
+    "pallet": "P10",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_271",
+   "descr": "part phase20#271 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#271",
+    "pallet": "P10",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_272",
+   "descr": "part phase20#272 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#272",
+    "pallet": "P10",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_273",
+   "descr": "part phase20#273 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#273",
+    "pallet": "P11",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_274",
+   "descr": "part phase20#274 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#274",
+    "pallet": "P11",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_275",
+   "descr": "part phase20#275 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#275",
+    "pallet": "P11",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_276",
+   "descr": "part phase20#276 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#276",
+    "pallet": "P11",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase30_277",
+   "descr": "part phase30#277 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#277",
+    "pallet": "P13",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_278",
+   "descr": "part phase30#278 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#278",
+    "pallet": "P13",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_279",
+   "descr": "part phase30#279 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#279",
+    "pallet": "P15",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_280",
+   "descr": "part phase30#280 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#280",
+    "pallet": "P15",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_281",
+   "descr": "part phase30#281 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#281",
+    "pallet": "P14",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_282",
+   "descr": "part phase30#282 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#282",
+    "pallet": "P14",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_283",
+   "descr": "part phase20#283 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#283",
+    "pallet": "P12",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_284",
+   "descr": "part phase20#284 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#284",
+    "pallet": "P12",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_285",
+   "descr": "part phase20#285 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#285",
+    "pallet": "P12",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_286",
+   "descr": "part phase20#286 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#286",
+    "pallet": "P12",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase30_287",
+   "descr": "part phase30#287 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#287",
+    "pallet": "P16",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_288",
+   "descr": "part phase30#288 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#288",
+    "pallet": "P16",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase30_289",
+   "descr": "part phase30#289 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#289",
+    "pallet": "P17",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_290",
+   "descr": "part phase30#290 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#290",
+    "pallet": "P17",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_291",
+   "descr": "part phase10#291 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#291",
+    "pallet": "P01",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_292",
+   "descr": "part phase10#292 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#292",
+    "pallet": "P01",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_293",
+   "descr": "part phase10#293 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#293",
+    "pallet": "P01",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_294",
+   "descr": "part phase10#294 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#294",
+    "pallet": "P01",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_295",
+   "descr": "part phase10#295 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#295",
+    "pallet": "P02",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_296",
+   "descr": "part phase10#296 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#296",
+    "pallet": "P02",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_297",
+   "descr": "part phase10#297 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#297",
+    "pallet": "P02",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_298",
+   "descr": "part phase10#298 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#298",
+    "pallet": "P02",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_299",
+   "descr": "part phase10#299 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#299",
+    "pallet": "P04",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_300",
+   "descr": "part phase10#300 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#300",
+    "pallet": "P04",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_301",
+   "descr": "part phase10#301 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#301",
+    "pallet": "P04",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_302",
+   "descr": "part phase10#302 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#302",
+    "pallet": "P04",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_303",
+   "descr": "part phase10#303 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#303",
+    "pallet": "P03",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_304",
+   "descr": "part phase10#304 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#304",
+    "pallet": "P03",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_305",
+   "descr": "part phase10#305 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#305",
+    "pallet": "P03",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_306",
+   "descr": "part phase10#306 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#306",
+    "pallet": "P03",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_307",
+   "descr": "part phase10#307 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#307",
+    "pallet": "P05",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_308",
+   "descr": "part phase10#308 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#308",
+    "pallet": "P05",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_309",
+   "descr": "part phase10#309 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#309",
+    "pallet": "P05",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_310",
+   "descr": "part phase10#310 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#310",
+    "pallet": "P05",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase10_311",
+   "descr": "part phase10#311 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#311",
+    "pallet": "P06",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase10_312",
+   "descr": "part phase10#312 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#312",
+    "pallet": "P06",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase10_313",
+   "descr": "part phase10#313 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#313",
+    "pallet": "P06",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase10_314",
+   "descr": "part phase10#314 (part00, phase10)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_raw.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase10#314",
+    "pallet": "P06",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_315",
+   "descr": "part phase20#315 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#315",
+    "pallet": "P07",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_316",
+   "descr": "part phase20#316 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#316",
+    "pallet": "P07",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_317",
+   "descr": "part phase20#317 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#317",
+    "pallet": "P07",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_318",
+   "descr": "part phase20#318 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#318",
+    "pallet": "P07",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_319",
+   "descr": "part phase20#319 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#319",
+    "pallet": "P08",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_320",
+   "descr": "part phase20#320 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#320",
+    "pallet": "P08",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_321",
+   "descr": "part phase20#321 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#321",
+    "pallet": "P08",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_322",
+   "descr": "part phase20#322 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#322",
+    "pallet": "P08",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_323",
+   "descr": "part phase20#323 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#323",
+    "pallet": "P09",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_324",
+   "descr": "part phase20#324 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#324",
+    "pallet": "P09",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_325",
+   "descr": "part phase20#325 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#325",
+    "pallet": "P09",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_326",
+   "descr": "part phase20#326 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#326",
+    "pallet": "P09",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_327",
+   "descr": "part phase20#327 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#327",
+    "pallet": "P10",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_328",
+   "descr": "part phase20#328 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#328",
+    "pallet": "P10",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_329",
+   "descr": "part phase20#329 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#329",
+    "pallet": "P10",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_330",
+   "descr": "part phase20#330 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#330",
+    "pallet": "P10",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase20_331",
+   "descr": "part phase20#331 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#331",
+    "pallet": "P11",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase20_332",
+   "descr": "part phase20#332 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#332",
+    "pallet": "P11",
+    "position": 2
+   }
+  },
+  {
+   "id": "phase20_333",
+   "descr": "part phase20#333 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#333",
+    "pallet": "P11",
+    "position": 3
+   }
+  },
+  {
+   "id": "phase20_334",
+   "descr": "part phase20#334 (part00, phase20)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase10_071.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase20#334",
+    "pallet": "P11",
+    "position": 4
+   }
+  },
+  {
+   "id": "phase30_335",
+   "descr": "part phase30#335 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#335",
+    "pallet": "P13",
+    "position": 1
+   }
+  },
+  {
+   "id": "phase30_336",
+   "descr": "part phase30#336 (part00, phase30)",
+   "type": "https://w3id.org/ontoeng/factory#Artifact",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "representations": [
+    {
+     "file": "part00_cut_phase20_052.glb",
+     "unit": 1
+    }
+   ],
+   "placementRelTo": "building",
+   "assignmentTo": [
+    "FMS"
+   ],
+   "properties": {
+    "part_name": "phase30#336",
+    "pallet": "P13",
+    "position": 2
+   }
+  },
+  {
    "id": "LU1.state",
    "descr": "state log of LU1 (empty mesh)",
    "type": "https://w3id.org/ontoeng/factory#Artifact",
